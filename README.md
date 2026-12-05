@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".card.svg" alt="Hiren Keraliya - animated live GitHub identity card" width="100%"/>
+<img src="card.svg" alt="Hiren Keraliya - animated live GitHub identity card" width="100%"/>
 
 <br/>
 
