@@ -4,13 +4,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=keraliyahiren&label=PROFILE%20VIEWS&color=ff7a2f&labelColor=0a1020&style=flat-square)
-![Open to Work](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-ff7a2f?style=flat-square&labelColor=0a1020)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a1020)](https://linkedin.com/in/[your-linkedin])
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-ff7a2f?style=flat-square&logo=gmail&logoColor=white&labelColor=0a1020)](mailto:[your-email])
-[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=flat-square&logo=fiverr&logoColor=white&labelColor=0a1020)](https://www.fiverr.com/[your-fiverr-username])
-
 <br/>
 
 <img src="./assets/about.svg" alt="About Hiren Keraliya" width="100%"/>
