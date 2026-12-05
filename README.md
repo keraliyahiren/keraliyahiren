@@ -67,8 +67,7 @@ I build **end-to-end data science solutions**: data collection, cleaning, analys
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ff7a2f?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0a1020)](https://[your-portfolio-link])
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-ff7a2f?style=flat-square&logo=gmail&logoColor=white&labelColor=0a1020)](mailto:[your-email])
-[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=flat-square&logo=fiverr&logoColor=white&labelColor=0a1020)](https://www.fiverr.com/[your-fiverr-username])
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ff7a2f?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0a1020)](https://keraliyahiren.github.io)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-ff7a2f?style=flat-square&logo=gmail&logoColor=white&labelColor=0a1020)](mailto:keraliyahiren99@gmail.com)
 
 </div>
