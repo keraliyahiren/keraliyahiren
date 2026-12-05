@@ -17,7 +17,7 @@ MONO = "'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monos
 
 QUERY = """query($login:String!){user(login:$login){
   followers{totalCount}
-  repositories(ownerType:OWNER,privacy:PUBLIC,first:100){
+  repositories(ownerAffiliations:OWNER,privacy:PUBLIC,first:100){
     totalCount nodes{isFork stargazerCount primaryLanguage{name}}}
   contributionsCollection{contributionCalendar{totalContributions}}}}"""
 
