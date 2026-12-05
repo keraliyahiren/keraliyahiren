@@ -1,126 +1,74 @@
-
 <div align="center">
 
 <img src="./card.svg" alt="Hiren Keraliya - animated live GitHub identity card" width="100%"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=keraliyahiren&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Scientist-brightgreen?style=for-the-badge&logo=target&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=keraliyahiren&label=PROFILE%20VIEWS&color=ff7a2f&labelColor=0a1020&style=flat-square)
+![Open to Work](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-ff7a2f?style=flat-square&labelColor=0a1020)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[your-linkedin])
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[your-email])
-[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/[your-fiverr-username])
-
-</div>
-
----
-
-## 👋 About Me
-
-```python
-class DataScientist:
-    name     = "Hiren Keraliya"
-    role     = "Data Scientist"
-    background = ["Data Science", "Full-Stack Web Development"]
-    focus    = ["Machine Learning", "Healthcare", "Agriculture"]
-    philosophy = "Accurate, practical, and easy to understand."
-    status   = "Open to full-time opportunities 🚀"
-
-    def what_i_do(self):
-        return "Clean data -> Analyze -> Model -> Deliver clear business decisions"
-```
-
-I build **end-to-end data science solutions**: data collection, cleaning, analysis, machine learning, dashboards, and automated workflows. I solve problems like **customer churn, sales forecasting, and business prediction**, and I care most about work that creates measurable real-world impact.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-| Area | Skills |
-|---|---|
-| 🤖 **Machine Learning** | Classification, Regression, Forecasting, Model Evaluation |
-| 🧹 **Data Work** | Cleaning, Preprocessing, EDA, Feature Engineering |
-| 📊 **Visualization** | Dashboards, Matplotlib, Seaborn |
-| 🗄️ **Databases** | SQL, MySQL |
-| 🌐 **Web** | Full-Stack Web Development |
-
----
-
-## 🔄 My Workflow
-
-```mermaid
-flowchart LR
-    A[📥 Collect Data] --> B[🧹 Clean & Preprocess]
-    B --> C[🔍 Explore & Analyze]
-    C --> D[🤖 Build Model]
-    D --> E[📏 Evaluate]
-    E --> F[📊 Dashboard & Report]
-    F --> G[✅ Business Decision]
-```
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| 🏥 **[Project Name]** | [One line: problem solved and result, e.g. "Predicts patient readmission with 87% accuracy"] | Python, Scikit-learn |
-| 🌾 **[Project Name]** | [One line: e.g. "Forecasts crop yield from weather and soil data"] | Pandas, Scikit-learn |
-| 📉 **[Project Name]** | [One line: e.g. "Identifies customers likely to churn, cutting churn risk by X%"] | Python, SQL |
-| 📊 **[Project Name]** | [One line: e.g. "Interactive sales dashboard with automated reporting"] | Python, MySQL |
-
-> 💡 Recruiters: add a **result number** to each project (accuracy, % improvement, time saved). It is the first thing they look for.
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=keraliyahiren&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keraliyahiren&layout=compact&theme=tokyonight&hide_border=true" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a1020)](https://linkedin.com/in/[your-linkedin])
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-ff7a2f?style=flat-square&logo=gmail&logoColor=white&labelColor=0a1020)](mailto:[your-email])
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=flat-square&logo=fiverr&logoColor=white&labelColor=0a1020)](https://www.fiverr.com/[your-fiverr-username])
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=keraliyahiren&theme=tokyonight&hide_border=true" />
+<img src="./assets/about.svg" alt="About Hiren Keraliya" width="100%"/>
 
 </div>
 
----
+I build **end-to-end data science solutions**: data collection, cleaning, analysis, machine learning, dashboards, and automated workflows. I solve problems like **customer churn, sales forecasting, and business prediction**, and I care most about work that creates measurable real-world impact.
 
-## 🎯 What I'm Looking For
-
-- 💼 Full-time **Data Scientist** roles
-- 🧠 Teams building intelligent, data-driven products
-- 🏥 Problems in **Healthcare** and 🌾 **Agriculture**
-- 📚 Growing further in Machine Learning and AI
-
----
-
-## 🤝 Let's Connect
+<br/>
 
 <div align="center">
 
-**Have a data problem? Let's turn it into a decision.**
+<img src="./assets/stack.svg" alt="Tech stack and capabilities" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://[your-portfolio-link])
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[your-email])
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="./assets/workflow.svg" alt="Data science workflow" width="100%"/>
+
+<br/><br/>
+
+<img src="./assets/projects.svg" alt="Projects" width="100%"/>
+
+</div>
+
+| Project | What it does | Tech |
+|---|---|---|
+| **[Project Name](https://github.com/keraliyahiren/[repo])** | [Problem solved and result, e.g. "Predicts patient readmission with 87% accuracy"] | Python, Scikit-learn |
+| **[Project Name](https://github.com/keraliyahiren/[repo])** | [e.g. "Forecasts crop yield from weather and soil data"] | Pandas, Scikit-learn |
+| **[Project Name](https://github.com/keraliyahiren/[repo])** | [e.g. "Identifies customers likely to churn"] | Python, SQL |
+| **[Project Name](https://github.com/keraliyahiren/[repo])** | [e.g. "Interactive sales dashboard with automated reporting"] | Python, MySQL |
+
+<br/>
+
+<div align="center">
+
+<img src="./assets/stats.svg" alt="GitHub stats" width="100%"/>
+
+<br/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=keraliyahiren&show_icons=true&hide_border=true&count_private=true&bg_color=060b18&title_color=ff7a2f&text_color=c9d3f0&icon_color=ff7a2f" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keraliyahiren&layout=compact&hide_border=true&bg_color=060b18&title_color=ff7a2f&text_color=c9d3f0" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=keraliyahiren&hide_border=true&background=060b18&ring=ff7a2f&fire=ff7a2f&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff7a2f&sideLabels=9aa6c8&dates=7f8bad" />
+
+<br/><br/>
+
+<img src="./assets/looking.svg" alt="What I am looking for" width="100%"/>
+
+<br/><br/>
+
+<img src="./assets/connect.svg" alt="Contact" width="100%"/>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ff7a2f?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0a1020)](https://[your-portfolio-link])
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-ff7a2f?style=flat-square&logo=gmail&logoColor=white&labelColor=0a1020)](mailto:[your-email])
+[![Fiverr](https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=flat-square&logo=fiverr&logoColor=white&labelColor=0a1020)](https://www.fiverr.com/[your-fiverr-username])
 
 </div>
