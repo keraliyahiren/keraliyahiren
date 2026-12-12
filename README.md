@@ -19,19 +19,7 @@
 <img src="./assets/workflow.svg" alt="Data science workflow" width="100%"/>
 <br/>
 <br/>
-<img src="./assets/projects.svg" alt="Projects and selected project cards" width="100%"/>
-<br/><br/>
-<img src="./assets/stats.svg" alt="GitHub stats and activity overview" width="100%"/>
-<br/><br/>
-<img src="./assets/looking.svg" alt="What I am looking for" width="100%"/>
 </div>
-
-I am interested in **entry-level Data Scientist, Machine Learning, and Data Analyst opportunities** where I can contribute to practical data projects and keep developing my skills.
-
-**Certifications**
-- NASSCOM FutureSkills Prime — Certified Data Scientist
-- IABAC — Data Science Foundation
-- Deloitte Forage — Data Analytics Simulation
 
 <div align="center">
 <br/>
