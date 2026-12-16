@@ -1,0 +1,134 @@
+{
+  "username": "keraliyahiren",
+  "name": "HIREN",
+  "role": "DATA SCIENCE",
+  "location": "Surendranagar, Gujarat",
+  "photo": "",
+  "email": "hirenkeraliya99@gmail.com",
+  "links": {
+    "github": "https://github.com/keraliyahiren",
+    "linkedin": "https://linkedin.com/in/keraliyahiren/",
+    "email": "mailto:hirenkeraliya99@gmail.com",
+    "repositories": "https://github.com/keraliyahiren?tab=repositories"
+  },
+  "about": [
+    {
+      "date": "2026-12-16",
+      "label": "Building",
+      "message": "Developing my Data Science skills, working on Machine Learning projects, and exploring AI-powered solutions.",
+      "period": "today"
+    },
+    {
+      "date": "2026-12",
+      "label": "Learning",
+      "message": "Strengthening Python, SQL, Machine Learning, Deep Learning, Generative AI, and Data Analytics.",
+      "period": "this week"
+    },
+    {
+      "date": "2026-11",
+      "label": "Shipped",
+      "message": "Completed hands-on projects in Data Science, Machine Learning, and Power BI, including customer churn prediction and data visualization.",
+      "period": "last month"
+    },
+    {
+      "date": "2022",
+      "label": "Started",
+      "message": "Began my journey in technology with a BCA, learning programming, web development, databases, and problem-solving.",
+      "period": "2022"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "Plotly",
+    "Seaborn",
+    "Matplotlib",
+    "Machine Learning",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "PHP",
+    "SQL",
+    "MySQL"
+  ],
+  "projects": [
+    {
+      "name": "ML_Projects",
+      "url": "https://github.com/keraliyahiren/ML_Projects",
+      "description": "Machine learning experiments and notebooks.",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "Python",
+        "ML",
+        "ipynb"
+      ]
+    },
+    {
+      "name": "Krushi-Manch",
+      "url": "https://github.com/keraliyahiren/Krushi-Manch",
+      "description": "Farmer-focused platform for agricultural services.",
+      "language": "PHP",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap",
+        "MySQL"
+      ]
+    },
+    {
+      "name": "Smart Agriculture Analytics",
+      "url": "https://github.com/keraliyahiren/smart-agriculture-analytics-powerbi",
+      "description": "Agricultural insights through an interactive Power BI report.",
+      "language": "Power BI",
+      "tags": [
+        "Power BI",
+        "DAX",
+        "Data Modeling"
+      ]
+    },
+    {
+      "name": "More repositories",
+      "url": "https://github.com/keraliyahiren?tab=repositories",
+      "description": "Explore additional experiments, learning projects, and builds.",
+      "language": "Explore",
+      "tags": [
+        "GitHub",
+        "Projects"
+      ]
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "empty": "#F1E2DD",
+      "levels": [
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ],
+      "accent": "#E1141A"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "empty": "#24100F",
+      "levels": [
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ],
+      "accent": "#FF5A5E"
+    }
+  }
+}
