@@ -7,7 +7,9 @@ if (!token) {
 }
 
 const username = 'keraliyahiren';
-const query = `query($login:String!,$from:DateTime!,$to:DateTime!){ user(login:$login){ name followers{totalCount} repositories(ownerAffiliations:OWNER,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name url description stargazerCount forkCount primaryLanguage{name color} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} } } contributionsCollection(from:$from,to:$to,includePrivateContributions:false){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} totalCommitContributions totalPullRequestContributions totalIssueContributions} } }`;
+const query = `query($login:String!,$from:DateTime!,$to:DateTime!){ user(login:$login){ name followers(first: 1) {
+  totalCount
+} repositories(ownerAffiliations:OWNER,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name url description stargazerCount forkCount primaryLanguage{name color} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} } } contributionsCollection(from:$from,to:$to,includePrivateContributions:false){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} totalCommitContributions totalPullRequestContributions totalIssueContributions} } }`;
 const year = new Date().getUTCFullYear();
 const from = `${year}-01-01T00:00:00Z`;
 const to = `${year}-12-31T23:59:59Z`;
