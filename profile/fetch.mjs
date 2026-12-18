@@ -35,6 +35,10 @@ if (!response.ok) {
     `GitHub GraphQL failed: ${response.status} ${JSON.stringify(payload)}`
   );
 }
+<<<<<<< HEAD
+=======
+const payload = await response.json();
+>>>>>>> f8d26f3a7f49db7319f332fc8353989ae46aeaa6
 if (payload.errors?.length) throw new Error(payload.errors.map(e => e.message).join('; '));
 const user = payload.data?.user;
 if (!user) throw new Error(`GitHub user not found: ${username}`);
