@@ -75,7 +75,25 @@ function write(name,content){return writeFile(new URL(name,out),content);}
 
 for(const theme of themes){
  const c=config.colors[theme];
- const faceShades=theme==='light'?['#FBE9E5','#F7C6BF','#F08A80','#E95B55','#E1141A','#B80F15','#9A0B10']:['#321014','#4A1014','#5A0D12','#7E1118','#9A1218','#E1141A','#FF5A5E'];
+ const faceShades = theme === 'light'
+  ? [
+      '#E0F2FE',
+      '#BAE6FD',
+      '#7DD3FC',
+      '#38BDF8',
+      '#0284C7',
+      '#0369A1',
+      '#075985'
+    ]
+  : [
+      '#082F49',
+      '#0C4A6E',
+      '#075985',
+      '#0369A1',
+      '#0284C7',
+      '#38BDF8',
+      '#7DD3FC'
+    ];
  let face='';
  for(let r=0;r<40;r++)for(let col=0;col<40;col++){const dx=(col-19.5)/18,dy=(r-19)/19,head=dx*dx+dy*dy<.88;let idx=0;if(head&&photoPixels){const k=(r*40+col)*photoPixels.info.channels,rr=photoPixels.data[k],gg=photoPixels.data[k+1],bb=photoPixels.data[k+2],lum=.2126*rr+.7152*gg+.0722*bb;idx=Math.min(6,Math.floor(lum/256*7));}else if(head){const eyes=r>=17&&r<=18&&(col===13||col===14||col===25||col===26),mouth=r>=27&&r<=28&&col>=16&&col<=23,hair=r<11&&Math.abs(col-19.5)<17;idx=1+((r*3+col*5)%6);if(hair)idx=6;if(eyes||mouth)idx=0;}face+=rect(90+col*7,100+r*7,6,6,head?faceShades[idx]:c.card,1,`class="pop" style="animation-delay:${(r*40+col)*.0008}s"`);}
  let header=svgStart(1280,420,c,13)+txt(54,58,'/ PROFILE / 01',13,'var(--muted)',600)+face+txt(390,90,'HELLO, I AM',14,'var(--muted)',600)+pixelName(config.name,390,125,11,4)+`<defs><linearGradient id="shine"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs><rect x="360" y="105" width="740" height="150" fill="url(#shine)" class="sweep"/>`+txt(390,285,config.role,23,'var(--text)',700)+txt(390,320,`⌖ ${config.location}`,16,'var(--muted)',400)+txt(90,390,photoPixels?'PHOTO / PIXELATED':'PHOTO PLACEHOLDER',9,'var(--muted)',500)+txt(90,410,`@${config.username}`,13,'var(--muted)',500)+txt(1060,410,'SQUARES / DATA / CODE',12,'var(--muted)',500)+endSvg;await write(`header-${theme}.svg`,header);
