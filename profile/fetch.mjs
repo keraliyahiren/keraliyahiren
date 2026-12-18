@@ -7,7 +7,9 @@ if (!token) {
 }
 
 const username = 'keraliyahiren';
-const query = `query($login:String!,$from:DateTime!,$to:DateTime!){ user(login:$login){ name followers{totalCount} repositories(ownerAffiliations:OWNER,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name url description stargazerCount forkCount primaryLanguage{name color} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} } } contributionsCollection(from:$from,to:$to,includePrivateContributions:false){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} totalCommitContributions totalPullRequestContributions totalIssueContributions} } }`;
+const query = `query($login:String!,$from:DateTime!,$to:DateTime!){ user(login:$login){ name followers(first: 1) {
+  totalCount
+} repositories(ownerAffiliations:OWNER,first:100,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name url description stargazerCount forkCount primaryLanguage{name color} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} } } contributionsCollection(from:$from,to:$to,includePrivateContributions:false){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount color}}} totalCommitContributions totalPullRequestContributions totalIssueContributions} } }`;
 const year = new Date().getUTCFullYear();
 const from = `${year}-01-01T00:00:00Z`;
 const to = `${year}-12-31T23:59:59Z`;
@@ -16,8 +18,23 @@ const response = await fetch('https://api.github.com/graphql', {
   headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
   body: JSON.stringify({ query, variables: { login: username, from, to } })
 });
-if (!response.ok) throw new Error(`GitHub GraphQL failed: ${response.status} ${response.statusText}`);
-const payload = await response.json();
+const responseText = await response.text();
+
+let payload;
+
+try {
+  payload = JSON.parse(responseText);
+} catch {
+  throw new Error(
+    `GitHub GraphQL returned invalid JSON: ${responseText}`
+  );
+}
+
+if (!response.ok) {
+  throw new Error(
+    `GitHub GraphQL failed: ${response.status} ${JSON.stringify(payload)}`
+  );
+}
 if (payload.errors?.length) throw new Error(payload.errors.map(e => e.message).join('; '));
 const user = payload.data?.user;
 if (!user) throw new Error(`GitHub user not found: ${username}`);
