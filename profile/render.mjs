@@ -3,6 +3,7 @@ import sharp from 'sharp';
 import * as simpleIcons from 'simple-icons';
 import subsetFont from 'subset-font';
 import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
 
 const root = new URL('./', import.meta.url);
 const config = JSON.parse(await readFile(new URL('config.json', root), 'utf8'));
@@ -35,9 +36,33 @@ const iconBySlug = new Map(Object.values(simpleIcons).filter(v=>v && typeof v===
 const iconSlug = item => ({'python':'python','pandas':'pandas','numpy':'numpy','scikit-learn':'scikitlearn','plotly':'plotly','seaborn':'seaborn','matplotlib':'matplotlib','machine learning':'tensorflow','html':'html5','css':'css3','javascript':'javascript','bootstrap':'bootstrap','php':'php','sql':'mysql','mysql':'mysql'}[item.toLowerCase()] ?? 'codepen');
 const iconMarkup=(slug,x,y,size=24)=>{const ico=iconBySlug.get(slug);if(!ico)return `<path d="M${x+2} ${y+5}l-5 7 5 7M${x+size-2} ${y+5}l5 7-5 7M${x+size*.42} ${y+size-2}l${size*.16}-${size+2}" stroke="var(--a)" stroke-width="2" fill="none" stroke-linecap="round"/>`;return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><path d="${ico.path}" fill="var(--a)"/></svg>`;};
 const readPhoto = async () => {
-  if(!config.photo) return null;
-  try { const path=new URL('../'+config.photo,root); const {data,info}=await sharp(path).resize(40,40,{fit:'cover',position:'attention'}).removeAlpha().raw().toBuffer({resolveWithObject:true}); return {data,info}; }
-  catch(e){console.warn(`Photo unavailable (${config.photo}): ${e.message}`);return null;}
+  if (!config.photo) {
+    console.warn('No profile photo configured.');
+    return null;
+  }
+
+  try {
+    const photoPath = fileURLToPath(
+      new URL('../' + config.photo, root)
+    );
+
+    const { data, info } = await sharp(photoPath)
+      .rotate()
+      .resize(40, 40, {
+        fit: 'cover',
+        position: 'attention'
+      })
+      .removeAlpha()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+
+    console.log('Profile photo loaded:', photoPath);
+
+    return { data, info };
+  } catch (error) {
+    console.error('Profile photo could not be loaded:', error.message);
+    throw error;
+  }
 };
 const photoPixels=await readPhoto();
 function pixelName(name,x,y,cell=10,gap=3) {
