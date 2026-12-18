@@ -18,7 +18,23 @@ const response = await fetch('https://api.github.com/graphql', {
   headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
   body: JSON.stringify({ query, variables: { login: username, from, to } })
 });
-if (!response.ok) throw new Error(`GitHub GraphQL failed: ${response.status} ${response.statusText}`);
+const responseText = await response.text();
+
+let payload;
+
+try {
+  payload = JSON.parse(responseText);
+} catch {
+  throw new Error(
+    `GitHub GraphQL returned invalid JSON: ${responseText}`
+  );
+}
+
+if (!response.ok) {
+  throw new Error(
+    `GitHub GraphQL failed: ${response.status} ${JSON.stringify(payload)}`
+  );
+}
 const payload = await response.json();
 if (payload.errors?.length) throw new Error(payload.errors.map(e => e.message).join('; '));
 const user = payload.data?.user;
