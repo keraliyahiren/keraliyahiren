@@ -101,34 +101,35 @@
       ]
     }
   ],
-  "colors": {
-    "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
-      "empty": "#F1E2DD",
-      "levels": [
-        "#F7C6BF",
-        "#F08A80",
-        "#E1141A",
-        "#9A0B10"
-      ],
-      "accent": "#E1141A"
-    },
-    "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B",
-      "empty": "#24100F",
-      "levels": [
-        "#5A0D12",
-        "#9A1218",
-        "#E1141A",
-        "#FF5A5E"
-      ],
-      "accent": "#FF5A5E"
-    }
+  
+"colors": {
+  "light": {
+    "card": "#F4F8FC",
+    "border": "#DCE7F1",
+    "text": "#172B45",
+    "muted": "#64748B",
+    "empty": "#E8EFF6",
+    "levels": [
+      "#BAE6FD",
+      "#7DD3FC",
+      "#0284C7",
+      "#075985"
+    ],
+    "accent": "#0284C7"
+  },
+  "dark": {
+    "card": "#071426",
+    "border": "#142A40",
+    "text": "#E6F1FA",
+    "muted": "#94A9BD",
+    "empty": "#11243A",
+    "levels": [
+      "#164E63",
+      "#0E7490",
+      "#0891B2",
+      "#38BDF8"
+    ],
+    "accent": "#38BDF8"
   }
+}
 }
