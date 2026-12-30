@@ -36,28 +36,34 @@
 </picture>
 
 <p align="center">
-<a href="https://github.com/keraliyahiren/ML_Projects">
+<a href="https://github.com/keraliyahiren/Flipkart-project">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
-  <img src="profile/cards/project-1-light.svg" alt="ML_Projects project card" width="630" style="width:49%;max-width:630px">
+  <img src="profile/cards/project-1-light.svg" alt="Flipkart CSAT project card" width="630" style="width:49%;max-width:630px">
 </picture>
 </a>
-<a href="https://github.com/keraliyahiren/Krushi-Manch">
+<a href="https://github.com/keraliyahiren/ML_Projects">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-  <img src="profile/cards/project-2-light.svg" alt="Krushi-Manch project card" width="630" style="width:49%;max-width:630px">
+  <img src="profile/cards/project-2-light.svg" alt="Machine Learning Projects project card" width="630" style="width:49%;max-width:630px">
+</picture>
+</a>
+<a href="https://github.com/keraliyahiren/Yes_Bank">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <img src="profile/cards/project-3-light.svg" alt="YES BANK Price Analysis project card" width="630" style="width:49%;max-width:630px">
 </picture>
 </a>
 <a href="https://github.com/keraliyahiren/smart-agriculture-analytics-powerbi">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-  <img src="profile/cards/project-3-light.svg" alt="Smart Agriculture Analytics project card" width="630" style="width:49%;max-width:630px">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <img src="profile/cards/project-4-light.svg" alt="Smart Agriculture Analytics project card" width="630" style="width:49%;max-width:630px">
 </picture>
 </a>
-<a href="https://github.com/keraliyahiren?tab=repositories">
+<a href="https://github.com/keraliyahiren/Krushi-Manch">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-  <img src="profile/cards/project-4-light.svg" alt="More repositories project card" width="630" style="width:49%;max-width:630px">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg">
+  <img src="profile/cards/project-5-light.svg" alt="Krushi Manch project card" width="630" style="width:49%;max-width:630px">
 </picture>
 </a>
 </p>
