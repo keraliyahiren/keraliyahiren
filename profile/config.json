@@ -56,80 +56,90 @@
   ],
   "projects": [
     {
-      "name": "ML_Projects",
-      "url": "https://github.com/keraliyahiren/ML_Projects",
-      "description": "Machine learning experiments and notebooks.",
-      "language": "Jupyter Notebook",
+      "name": "Flipkart CSAT",
+      "url": "https://github.com/keraliyahiren/Flipkart-project",
+      "description": "Customer support analytics and CSAT classification using machine learning.",
+      "language": "Python",
       "tags": [
         "Python",
-        "ML",
-        "ipynb"
+        "EDA",
+        "Classification",
+        "scikit-learn"
       ]
     },
     {
-      "name": "Krushi-Manch",
-      "url": "https://github.com/keraliyahiren/Krushi-Manch",
-      "description": "Farmer-focused platform for agricultural services.",
-      "language": "PHP",
+      "name": "Machine Learning Projects",
+      "url": "https://github.com/keraliyahiren/ML_Projects",
+      "description": "A collection of applied classification, regression, and data analysis notebooks.",
+      "language": "Jupyter Notebook",
       "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Bootstrap",
-        "MySQL"
+        "Python",
+        "Machine Learning",
+        "EDA"
+      ]
+    },
+    {
+      "name": "YES BANK Price Analysis",
+      "url": "https://github.com/keraliyahiren/Yes_Bank",
+      "description": "Historical stock data exploration and regression modelling.",
+      "language": "Python",
+      "tags": [
+        "Regression",
+        "Time Series",
+        "EDA"
       ]
     },
     {
       "name": "Smart Agriculture Analytics",
       "url": "https://github.com/keraliyahiren/smart-agriculture-analytics-powerbi",
-      "description": "Agricultural insights through an interactive Power BI report.",
+      "description": "Interactive Power BI analysis of crop yield, soil, weather, and regional trends.",
       "language": "Power BI",
       "tags": [
         "Power BI",
         "DAX",
-        "Data Modeling"
+        "Analytics"
       ]
     },
     {
-      "name": "More repositories",
-      "url": "https://github.com/keraliyahiren?tab=repositories",
-      "description": "Explore additional experiments, learning projects, and builds.",
-      "language": "Explore",
+      "name": "Krushi Manch",
+      "url": "https://github.com/keraliyahiren/Krushi-Manch",
+      "description": "A web platform that organizes agricultural information and farmer-focused modules.",
+      "language": "PHP",
       "tags": [
-        "GitHub",
-        "Projects"
+        "PHP",
+        "MySQL",
+        "Web"
       ]
     }
   ],
-  
-"colors": {
-  "light": {
-    "card": "#F4F8FC",
-    "border": "#DCE7F1",
-    "text": "#172B45",
-    "muted": "#64748B",
-    "empty": "#E8EFF6",
-    "levels": [
-      "#BAE6FD",
-      "#7DD3FC",
-      "#0284C7",
-      "#075985"
-    ],
-    "accent": "#0284C7"
-  },
-  "dark": {
-    "card": "#071426",
-    "border": "#142A40",
-    "text": "#E6F1FA",
-    "muted": "#94A9BD",
-    "empty": "#11243A",
-    "levels": [
-      "#164E63",
-      "#0E7490",
-      "#0891B2",
-      "#38BDF8"
-    ],
-    "accent": "#38BDF8"
+  "colors": {
+    "light": {
+      "card": "#F4F8FC",
+      "border": "#DCE7F1",
+      "text": "#172B45",
+      "muted": "#64748B",
+      "empty": "#E8EFF6",
+      "levels": [
+        "#BAE6FD",
+        "#7DD3FC",
+        "#0284C7",
+        "#075985"
+      ],
+      "accent": "#0284C7"
+    },
+    "dark": {
+      "card": "#071426",
+      "border": "#142A40",
+      "text": "#E6F1FA",
+      "muted": "#94A9BD",
+      "empty": "#11243A",
+      "levels": [
+        "#164E63",
+        "#0E7490",
+        "#0891B2",
+        "#38BDF8"
+      ],
+      "accent": "#38BDF8"
+    }
   }
-}
 }
