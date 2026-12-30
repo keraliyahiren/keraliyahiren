@@ -1,40 +1,33 @@
 {
   "username": "keraliyahiren",
-  "name": "HIREN",
-  "role": "DATA SCIENCE",
-  "location": "Surendranagar, Gujarat",
+  "name": "HIREN KERALIYA",
+  "role": "DATA SCIENTIST | DATA ANALYST",
+  "location": "India",
   "photo": "assets/hiren.jpg",
-  "email": "hirenkeraliya99@gmail.com",
   "links": {
     "github": "https://github.com/keraliyahiren",
     "linkedin": "https://linkedin.com/in/keraliyahiren/",
-    "email": "mailto:hirenkeraliya99@gmail.com",
+    "email": "https://linkedin.com/in/keraliyahiren/",
     "repositories": "https://github.com/keraliyahiren?tab=repositories"
   },
   "about": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12",
       "label": "Building",
-      "message": "Developing my Data Science skills, working on Machine Learning projects, and exploring AI-powered solutions.",
-      "period": "today"
+      "message": "Developing practical machine learning and data analytics projects, from data preparation and exploration to model evaluation and communication.",
+      "period": "current"
     },
     {
       "date": "2026-12",
-      "label": "Learning",
-      "message": "Strengthening Python, SQL, Machine Learning, Deep Learning, Generative AI, and Data Analytics.",
-      "period": "this week"
+      "label": "Focus",
+      "message": "Python, SQL, Pandas, NumPy, scikit-learn, data visualization, and Power BI.",
+      "period": "current"
     },
     {
       "date": "2026-11",
-      "label": "Shipped",
-      "message": "Completed hands-on projects in Data Science, Machine Learning, and Power BI, including customer churn prediction and data visualization.",
-      "period": "last month"
-    },
-    {
-      "date": "2022",
-      "label": "Started",
-      "message": "Began my journey in technology with a BCA, learning programming, web development, databases, and problem-solving.",
-      "period": "2022"
+      "label": "Projects",
+      "message": "Built customer satisfaction analytics and classification work, stock price analysis, and business intelligence dashboards.",
+      "period": "recent"
     }
   ],
   "stack": [
